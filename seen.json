@@ -7423,6 +7423,21 @@
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0x6941991d14a197429faa69735221448a0595900d10456bfa0c10402ea14bbb22"
     },
+    "dex:base:0x94d776f5f75aea399525f512c37364c822e8d25e": {
+      "address": "0x94D776f5F75AEa399525f512C37364C822e8D25e",
+      "bonded_ms": 1795872694000,
+      "chain": "base",
+      "created_ms": 1795872694000,
+      "exact_ticker": false,
+      "liquidity_usd": 217570.18,
+      "mcap": 219768,
+      "name": "World Oil Fund Institution",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "WOFI",
+      "url": "https://dexscreener.com/base/0xdb3921939f062c4dc75c29502b9ed13812ec7d7da1e67db335ed392546710903"
+    },
     "dex:base:0x94de808744C2a16E8113F856C27FB731e8dd44D3": {
       "address": "0x94de808744C2a16E8113F856C27FB731e8dd44D3",
       "bonded_ms": 1792536191000,
