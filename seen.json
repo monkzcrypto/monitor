@@ -3224,6 +3224,21 @@
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0xb80c1844869e0ac74159d4d13d067992bae1555627113c41790287a8a16379ac"
     },
+    "dex:base:0x2cd4f3f8de5f8c8385ef31ef3f346fd5551357d6": {
+      "address": "0x2cD4f3F8De5f8c8385ef31ef3F346Fd5551357d6",
+      "bonded_ms": 1789944223000,
+      "chain": "base",
+      "created_ms": 1789944223000,
+      "exact_ticker": false,
+      "liquidity_usd": 115069.77,
+      "mcap": 116232,
+      "name": "Vanguard Oil Fund Institution",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "VOFI",
+      "url": "https://dexscreener.com/base/0x52e15e04b4466c0575abce63bd212d3fccb6d3563e19d235e0ce5e158d0ea9cb"
+    },
     "dex:base:0x2d193dec190407a063bfa94cdbc8c644f2f9f9e5": {
       "address": "0x2D193dEc190407a063BfA94Cdbc8C644F2F9f9E5",
       "bonded_ms": 1792602051000,
