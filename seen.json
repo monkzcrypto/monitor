@@ -1,6 +1,6 @@
 {
   "email_count": {
-    "count": 1,
+    "count": 2,
     "date": "2026-12-02"
   },
   "emailed": [
@@ -754,7 +754,7 @@
       "address": "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof",
       "chain": "solana",
       "exact_ticker": true,
-      "followed_up": false,
+      "followed_up": true,
       "message_id": "<179618405362.2367.9690298788974822304@gmail.com>",
       "name": "Institutional Oil Fund",
       "name_match": true,
