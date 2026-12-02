@@ -1,7 +1,7 @@
 {
   "email_count": {
-    "count": 2,
-    "date": "2026-11-28"
+    "count": 1,
+    "date": "2026-12-02"
   },
   "emailed": [
     "0x6dA938d182Bd2aA5ff5312D9692f6DCac4297F33",
@@ -171,7 +171,8 @@
     "0x2751156dEf05598954Da94719B29F845193C0D41",
     "0xDd66690dEf0D22ca6f5e2b40c3047781821Bb300",
     "0xCF17f45a7869299F27ee29a7267c8EB07dF87777",
-    "0xc3b8f3ebE0Fe5846C72923d649561FE5633f2C6F"
+    "0xc3b8f3ebE0Fe5846C72923d649561FE5633f2C6F",
+    "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof"
   ],
   "heartbeat": "2026-12-02",
   "initialized": true,
@@ -748,6 +749,19 @@
       "subject": "MALICIOUS token report (Solana): Dyk2fxwqMW5vMPaL5coBr1rsrnnHoN925JzMoEH7pump",
       "symbol": "IOF",
       "url": "https://dexscreener.com/solana/9qnxflzs3a7sgzzk4mdqmgop8ajwadhc7cdizgesp5fm"
+    },
+    "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof": {
+      "address": "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof",
+      "chain": "solana",
+      "exact_ticker": true,
+      "followed_up": false,
+      "message_id": "<179618405362.2367.9690298788974822304@gmail.com>",
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "sent_ms": 1796184055620.4893,
+      "subject": "MALICIOUS token report (Solana): GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof",
+      "symbol": "IOF",
+      "url": "https://dexscreener.com/solana/enaifebstem4hpwoyrfj8pykerzsxqztc4why2sraglw"
     },
     "GimbpHMAsdTAVc4o9aXkBVu4D8aWzkNd7osJxY6ppump": {
       "address": "GimbpHMAsdTAVc4o9aXkBVu4D8aWzkNd7osJxY6ppump",
@@ -13472,6 +13486,21 @@
       "source": "Onchain - bonded, trading on pumpswap",
       "symbol": "DARIO",
       "url": "https://dexscreener.com/solana/2babvjoscs34lz8yabthyrtapghynd2ytpftbdthluf6"
+    },
+    "dex:solana:GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof": {
+      "address": "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof",
+      "bonded_ms": 1796183453000,
+      "chain": "solana",
+      "created_ms": 1796183453000,
+      "exact_ticker": true,
+      "liquidity_usd": 135918502.68,
+      "mcap": 135986452,
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on raydium",
+      "symbol": "IOF",
+      "url": "https://dexscreener.com/solana/enaifebstem4hpwoyrfj8pykerzsxqztc4why2sraglw"
     },
     "dex:solana:GZRS3VwVRUwEzgposkzWygsUUiXtkJRXkCBCJ7Fvpump": {
       "address": "GZRS3VwVRUwEzgposkzWygsUUiXtkJRXkCBCJ7Fvpump",
