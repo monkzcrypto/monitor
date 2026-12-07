@@ -11328,6 +11328,21 @@
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0x04bc7e2922e7e31ff720ce03de675e02371d58bac15a80d4b1034985dc06dac8"
     },
+    "dex:bsc:0x09bbd95a7dee86a7d109576009f11f04e9011111": {
+      "address": "0x09bBD95a7DEE86a7D109576009F11f04E9011111",
+      "bonded_ms": 1791376299000,
+      "chain": "bsc",
+      "created_ms": 1791376299000,
+      "exact_ticker": true,
+      "liquidity_usd": 3051.74,
+      "mcap": 3052,
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "IOF",
+      "url": "https://dexscreener.com/bsc/0x53da3233a9d425ff8760f2469d0ac9d973b543857dc046023fec8c038d08b2e3"
+    },
     "dex:bsc:0x11A31b833d43853f8869C9EEc17F60e3B4d2a753": {
       "address": "0x11A31b833d43853f8869C9EEc17F60e3B4d2a753",
       "bonded_ms": 1715225748000,
