@@ -5057,6 +5057,21 @@
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0xe1d30744474bd5ea2a9dead2f67a3ac42641a183345448cd3a5ec5a10711f304"
     },
+    "dex:base:0x469212d55457627ed7a93c85f81973dda544c23c": {
+      "address": "0x469212d55457627ed7A93c85F81973DDa544c23c",
+      "bonded_ms": 1796925500000,
+      "chain": "base",
+      "created_ms": 1796925500000,
+      "exact_ticker": false,
+      "liquidity_usd": 133021.32,
+      "mcap": 134365,
+      "name": "Petroleum Investment Oil Fund (PIOF)",
+      "name_match": false,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "PIFO",
+      "url": "https://dexscreener.com/base/0x6c7b567e388893fd84c285160d40aa5bb2b67d42ba814c11d3f6759a1a8f4662"
+    },
     "dex:base:0x474a5b0e0e2c3003BA6155FF0cA555953C56Dc41": {
       "address": "0x474a5b0e0e2c3003BA6155FF0cA555953C56Dc41",
       "bonded_ms": 1791828701000,
