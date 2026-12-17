@@ -10548,6 +10548,21 @@
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0xde7ef32d79bb16707cd0842184436f28c5ba9711388e8cf53cd429f7924aa486"
     },
+    "dex:base:0xe1d944944c3686d3bfad6bd1e25f451371407ba3": {
+      "address": "0xe1d944944C3686d3BfAd6Bd1E25f451371407Ba3",
+      "bonded_ms": 1772920193000,
+      "chain": "base",
+      "created_ms": 1772920193000,
+      "exact_ticker": false,
+      "liquidity_usd": 15369.36,
+      "mcap": 15329,
+      "name": "Nioform",
+      "name_match": false,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "NIOFORM",
+      "url": "https://dexscreener.com/base/0xdbdd26877965056827d55a65d189ce2cdf619cea50e76feae399092575c87e29"
+    },
     "dex:base:0xe37979c927f4579b0ab07c6d6c6e2b70306e35b3": {
       "address": "0xe37979c927f4579b0ab07c6d6c6e2b70306e35b3",
       "bonded_ms": 1791840937000.0,
