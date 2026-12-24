@@ -11583,6 +11583,21 @@
       "symbol": "IOF",
       "url": "https://dexscreener.com/ethereum/0x134b9985919e47c2cc635d6e481239aa0e9ffa188f3874bd877aa8fde8ce0e35"
     },
+    "dex:ink:0x305c672349a3160e9fcb96c4cf9a67fe0559eba8": {
+      "address": "0x305C672349A3160E9fcb96C4CF9A67fE0559ebA8",
+      "bonded_ms": 1798141481000,
+      "chain": "ink",
+      "created_ms": 1798141481000,
+      "exact_ticker": false,
+      "liquidity_usd": 5002.93,
+      "mcap": 5003,
+      "name": "Studio Frogs",
+      "name_match": false,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "STUDIOF",
+      "url": "https://dexscreener.com/ink/0x476905c364ee0bcf9febdd772c68d83caf8e56f10842444b3656573faac5d6ad"
+    },
     "dex:monad:0xdde35c690b9760d5918fe590d25e153a1aa41111": {
       "address": "0xDde35c690b9760d5918FE590d25e153a1aa41111",
       "bonded_ms": 1797240881000,
