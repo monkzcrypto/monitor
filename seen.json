@@ -11328,6 +11328,21 @@
       "symbol": "IFO",
       "url": "https://www.geckoterminal.com/base/pools/0xf5a4a7ec61a0a1a487bb55a473099ff94b678f77540aa296fada9da9c2c973cb"
     },
+    "dex:base:0xfe20d8d1bfb2113ac2c975acf3b3d9e64f7a2cd0": {
+      "address": "0xfe20D8d1bFB2113Ac2C975Acf3B3D9e64f7a2Cd0",
+      "bonded_ms": 1791324333000,
+      "chain": "base",
+      "created_ms": 1791324333000,
+      "exact_ticker": false,
+      "liquidity_usd": 6278.89,
+      "mcap": 12906,
+      "name": "spcxsiofficial",
+      "name_match": false,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on uniswap",
+      "symbol": "spcxsiofficial",
+      "url": "https://dexscreener.com/base/0x2c29c47e253543f43c18281c73f5c42f548dbdd9bd22ca565cf25271195999c8"
+    },
     "dex:base:0xff6368d196c65e9aefa775ba73b38536c55c2432": {
       "address": "0xff6368d196c65e9aefa775ba73b38536c55c2432",
       "bonded_ms": 1792007359000.0,
