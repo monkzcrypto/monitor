@@ -13711,6 +13711,21 @@
       "symbol": "IOF",
       "url": "https://dexscreener.com/solana/enaifebstem4hpwoyrfj8pykerzsxqztc4why2sraglw"
     },
+    "dex:solana:GWWSMCBgq1C6KzX5Uj87Z8fhnWcWGFT2LrC1norEpump": {
+      "address": "GWWSMCBgq1C6KzX5Uj87Z8fhnWcWGFT2LrC1norEpump",
+      "bonded_ms": 1795833293000,
+      "chain": "solana",
+      "created_ms": 1795833293000,
+      "exact_ticker": false,
+      "liquidity_usd": 77602.75,
+      "mcap": 1368401,
+      "name": "World Oil Fund Institution",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on pumpswap",
+      "symbol": "WOFI",
+      "url": "https://dexscreener.com/solana/bwzqqsbza4ihhctdyv4dvokys7s2x38uzxwxrar1d1d5"
+    },
     "dex:solana:GZRS3VwVRUwEzgposkzWygsUUiXtkJRXkCBCJ7Fvpump": {
       "address": "GZRS3VwVRUwEzgposkzWygsUUiXtkJRXkCBCJ7Fvpump",
       "bonded_ms": 1793319576000,
