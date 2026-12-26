@@ -175,7 +175,7 @@
     "GTXehb2v1sdWokgXbfUsUYoM3RZ33TxrASeevXH2Hiof",
     "FETrqCBQbMdKiZjjheBNvm44N1u5DgujUVKy9egfQdQa"
   ],
-  "heartbeat": "2026-12-25",
+  "heartbeat": "2026-12-26",
   "initialized": true,
   "mode": "bonded-v4",
   "reports": {
@@ -994,6 +994,21 @@
       "symbol": "IOF",
       "url": "https://dexscreener.com/base/0xb7aecffbe5f7aeb7b7aef4a06ee80d4d130c870c847217256adccdf4fb8f97c4"
     },
+    "dex:base:0x0411777972b5f2eb0c592c041cee70ebc6701efb": {
+      "address": "0x0411777972b5f2eb0c592c041cee70ebc6701efb",
+      "bonded_ms": 1791043427000.0,
+      "chain": "base",
+      "created_ms": 1791043427000.0,
+      "exact_ticker": true,
+      "liquidity_usd": 50.8986,
+      "mcap": 590.5002238,
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on doppler-base (GeckoTerminal)",
+      "symbol": "IOF",
+      "url": "https://www.geckoterminal.com/base/pools/0x87b11d5ba2d24e05870d44e51eae51a1debd9e7237b11a976f2a7d8c1837b822"
+    },
     "dex:base:0x0415b8373074363eeda2c8bc7b68e45a9b72d2ad": {
       "address": "0x0415B8373074363Eeda2C8bC7b68e45a9b72D2aD",
       "bonded_ms": 1793376459000,
@@ -1578,6 +1593,21 @@
       "source": "Onchain - bonded, trading on uniswap-v4-base (GeckoTerminal)",
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0x5a31c99379c14811f9c062b7a5f61d562b289df54c3345cd978dac8ddcbfc3f4"
+    },
+    "dex:base:0x0dc193acc3f87554a53d7f12a9262b2b7f4cc2f2": {
+      "address": "0x0dc193acc3f87554a53d7f12a9262b2b7f4cc2f2",
+      "bonded_ms": 1791048475000.0,
+      "chain": "base",
+      "created_ms": 1791048475000.0,
+      "exact_ticker": true,
+      "liquidity_usd": 50.6525,
+      "mcap": 588.3841555,
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on doppler-base (GeckoTerminal)",
+      "symbol": "IOF",
+      "url": "https://www.geckoterminal.com/base/pools/0x442398ed378d4e720413d8304e5956648353c59e2c5917a78c95b3f497a44b63"
     },
     "dex:base:0x0e2a6ff589bed640702f135cd8663ad84bcf6a82": {
       "address": "0x0e2a6ff589bed640702f135cd8663ad84bcf6a82",
@@ -4053,6 +4083,21 @@
       "source": "Onchain - bonded, trading on uniswap-v4-base (GeckoTerminal)",
       "symbol": "IOF",
       "url": "https://www.geckoterminal.com/base/pools/0x4d0cf37aeb082c70f9119f5d9fb2448ff97637ab5252b36688e4b0a85f3039c6"
+    },
+    "dex:base:0x364e9c150ebf8c5f439f3ef921374a22fd2fb279": {
+      "address": "0x364e9c150ebf8c5f439f3ef921374a22fd2fb279",
+      "bonded_ms": 1791040819000.0,
+      "chain": "base",
+      "created_ms": 1791040819000.0,
+      "exact_ticker": true,
+      "liquidity_usd": 43.3756,
+      "mcap": 502.3463056,
+      "name": "Institutional Oil Fund",
+      "name_match": true,
+      "reportable": true,
+      "source": "Onchain - bonded, trading on doppler-base (GeckoTerminal)",
+      "symbol": "IOF",
+      "url": "https://www.geckoterminal.com/base/pools/0xd195eac394679245f920fd4cd3122cdc6aed2ef7e23f0dcf59fdf51ab24e699a"
     },
     "dex:base:0x36bc14603424a3e06de459b11a4d9f924b4b3327": {
       "address": "0x36bC14603424A3E06De459b11a4d9F924B4b3327",
